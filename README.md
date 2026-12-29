@@ -1,5 +1,8 @@
 # rv-md-paper
 
+> [!WARNING]
+> This version is deprecated and gets no more changes. The new one, in my own design system, is [rvs-23/rv-md-paper](https://github.com/rvs-23/rv-md-paper).
+
 `mdpdf` turns a Markdown note into a print-quality PDF, with Typst and the rv-md-paper design. Version 1.0.
 
 Two page styles:
